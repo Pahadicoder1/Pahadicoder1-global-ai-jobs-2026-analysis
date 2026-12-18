@@ -72,16 +72,13 @@ synced, so they filter all four pages.
 
 ## Screenshots
 
-![Executive Overview](images/Executive Overview.png)
-![Salary Insights](images/Salary Insights.png)
-![Skills and Hiring Trends](images/Skills & Hiring.png)
-![Company and Hiring Trends](images/Company & Hiring Trends.png)
+![Executive Overview](images/Executive%20Overview.png)
 
-## Files
+![Salary Insights](images/Salary%20Insights.png)
 
-- `cleaning.py` – Python cleaning script
-- `global_ai_jobs_2026_cleaned.csv` – cleaned dataset
-- `dashboard.pbix` – Power BI file
+![Skills & Hiring Trends](images/Skills%20%26%20Hiring%20Trends.png)
+
+![Company & Hiring Trends](images/Company%20%26%20Hiring%20Trends.png)
 
 ## What I Learned
 
