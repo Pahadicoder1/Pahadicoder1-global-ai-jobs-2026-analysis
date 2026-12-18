@@ -89,4 +89,4 @@ Company & Hiring Trend
 - The difference between Count and Count (Distinct), and why it matters.
 - Measures vs calculated columns in DAX.
 - Checking the data before building charts, and checking whether chart totals make sense.
-- (Add 1–2 lines of your own here.)
+
