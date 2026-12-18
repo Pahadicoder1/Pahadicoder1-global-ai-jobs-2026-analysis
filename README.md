@@ -72,12 +72,16 @@ synced, so they filter all four pages.
 
 ## Screenshots
 
+Executive Overview
 ![Executive Overview](images/Executive%20Overview.png)
 
+Salary Insights
 ![Salary Insights](images/Salary%20Insights.png)
 
+Skills & Hiring Trends
 ![Skills & Hiring Trends](images/Skills%20%26%20Hiring%20Trends.png)
 
+Company & Hiring Trend
 ![Company & Hiring Trends](images/Company%20%26%20Hiring%20Trends.png)
 
 ## What I Learned
