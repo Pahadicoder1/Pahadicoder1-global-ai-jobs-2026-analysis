@@ -39,12 +39,12 @@ synced, so they filter all four pages.
 - **Sweden** (60), **UAE** (57) and **Ukraine** (54) are the top hiring countries.
 
 ### Salary
-- **United States** pays the most (~$227K), then the **UK** (~$177K) and **UAE** (~$156K).
+- **United States** pays the most ($227K), then the **UK** ($177K) and **UAE** ($156K).
   Vietnam is the lowest of the top five (~$104K).
-- Seniority matters most: **Executive (~$0.35M) earns about 5x more than Entry level (~$0.07M)**.
-- Job type (157K–163K) and work mode (on-site ~$162K, hybrid ~$158K, fully remote ~$158K)
+- Seniority matters most: **Executive ($0.35M) earns about 5x more than Entry level ($0.07M)**.
+- Job type (157K–163K) and work mode (on-site $162K, hybrid $158K, fully remote $158K)
   make very little difference, so remote jobs do not pay less.
-- Technology (~$168K) and Robotics (~$164K) lead on average salary.
+- Technology ($168K) and Robotics ($164K) lead on average salary.
 
 ### Skills and Hiring
 - **Python is required in about 80% of jobs (4,008 of 5,000)**. SQL, PyTorch, Research
@@ -63,7 +63,7 @@ synced, so they filter all four pages.
 ## Problems I Solved
 
 - **Inflated counts:** The table had 28,804 rows but only 5,000 unique Job IDs (a job
-  appears in several rows). Plain counts showed ~28.8K, so I used **Count (Distinct)** /
+  appears in several rows). Plain counts showed 28.8K, so I used **Count (Distinct)** /
   a DISTINCTCOUNT measure.
 - **Unreadable remote chart:** Remote Work Percentage was numeric, so I created a DAX
   calculated column (On-site / Hybrid / Fully Remote).
